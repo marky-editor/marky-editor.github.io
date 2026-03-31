@@ -1,0 +1,86 @@
+{% assign t = site.data[page.lang] %}
+<!DOCTYPE html>
+<html lang="{{ t.html_lang }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ t.title }} — {{ t.tagline }}</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+            line-height: 1.6;
+            color: #1a1a1a;
+        }
+        a { color: #0969da; }
+        ul { padding-left: 1.5rem; }
+        h2 { margin-top: 2rem; }
+        nav { margin-bottom: 2rem; }
+        nav a { margin-right: 1rem; }
+        .lang-switcher { margin-bottom: 1rem; font-size: 0.9rem; }
+        .lang-switcher a { margin-right: 0.75rem; }
+        .download-platform { margin-bottom: 1rem; }
+        .download-platform strong { display: inline; }
+        .coming-soon { color: #656d76; font-style: italic; }
+    </style>
+</head>
+<body>
+    <div class="lang-switcher">
+        {% if page.lang == "en" %}<strong>{{ t.languages.en }}</strong>{% else %}<a href="{{ site.baseurl }}/">{{ t.languages.en }}</a>{% endif %}
+        {% if page.lang == "es" %}<strong>{{ t.languages.es }}</strong>{% else %}<a href="{{ site.baseurl }}/es/">{{ t.languages.es }}</a>{% endif %}
+        {% if page.lang == "pt-br" %}<strong>{{ t.languages["pt-br"] }}</strong>{% else %}<a href="{{ site.baseurl }}/pt-br/">{{ t.languages["pt-br"] }}</a>{% endif %}
+    </div>
+
+    <h1>{{ t.title }}</h1>
+    <p><em>{{ t.tagline }}</em></p>
+
+    <p>{{ t.intro.text }}</p>
+
+    <h2>{{ t.features.title }}</h2>
+    <ul>
+        {% for item in t.features.items %}
+        <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>{{ t.goals.title }}</h2>
+    <ul>
+        {% for item in t.goals.items %}
+        <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>{{ t.downloads.title }}</h2>
+    <p>{{ t.downloads.latest }}</p>
+
+    <div class="download-platform">
+        <strong>{{ t.downloads.platforms.linux }}</strong><br>
+        <a href="https://github.com/marky-editor/marky/releases/download/v0.1.0/Marky-0.1.0.AppImage">AppImage</a>
+        &nbsp;|&nbsp;
+        <a href="https://github.com/marky-editor/marky/releases/download/v0.1.0/marky-linux-x64.tar.gz">tar.gz</a>
+    </div>
+
+    <div class="download-platform">
+        <strong>{{ t.downloads.platforms.windows }}</strong><br>
+        <span class="coming-soon">{{ t.downloads.coming_soon }}</span>
+    </div>
+
+    <div class="download-platform">
+        <strong>{{ t.downloads.platforms.macos }}</strong><br>
+        <span class="coming-soon">{{ t.downloads.coming_soon }}</span>
+    </div>
+
+    <hr>
+
+    <p>{{ t.source.text }}
+    <a href="https://github.com/marky-editor/marky">{{ t.source.link_text }}</a>.</p>
+
+    <nav>
+        {% if page.lang == "en" %}<a href="{{ site.baseurl }}/privacy.html">{{ t.nav.privacy }}</a>
+        {% elsif page.lang == "es" %}<a href="{{ site.baseurl }}/es/privacy.html">{{ t.nav.privacy }}</a>
+        {% else %}<a href="{{ site.baseurl }}/pt-br/privacy.html">{{ t.nav.privacy }}</a>{% endif %}
+    </nav>
+</body>
+</html>

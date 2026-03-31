@@ -1,0 +1,90 @@
+lang: en
+html_lang: en
+title: Marky
+tagline: A distraction-free Markdown editor for your desktop
+
+nav:
+  privacy: Privacy Policy
+
+intro:
+  text: >
+    Marky is an open source desktop Markdown editor for people who want a calm place to write.
+    It takes inspiration from Apostrophe on Linux, but is built as a cross-platform Electron app
+    with a modern React renderer, a live preview, a practical formatting toolbar, and fully local
+    exports to HTML and PDF. The goal is not to turn Markdown into a heavy WYSIWYG experience.
+    The goal is to make writing in plain Markdown feel comfortable, reliable, and a little warmer.
+
+features:
+  title: What it does
+  items:
+    - Live Markdown editing with split-view preview
+    - Editor-only, preview-only, and split-view modes
+    - A formatting toolbar for common Markdown actions
+    - Mermaid diagram rendering in fenced code blocks
+    - Local open, save, and save as workflows
+    - Export to standalone HTML and PDF
+    - Unsaved change tracking
+    - Custom cross-platform title bar and window controls
+
+goals:
+  title: Project goals
+  items:
+    - Keep the writing experience focused, calm, and human
+    - Preserve Markdown as the source of truth
+    - Make preview and export reliable, offline-safe, and consistent
+    - Keep the codebase modular, typed, and easy to contribute to
+    - Build something that feels intentionally crafted, not like a generic Electron shell
+
+downloads:
+  title: Downloads
+  latest: "Latest release: v0.1.0"
+  coming_soon: Coming soon
+  platforms:
+    linux: Linux
+    windows: Windows
+    macos: macOS
+
+source:
+  text: Marky is open source software licensed under AGPL-3.0.
+  link_text: View the source code on GitHub
+
+privacy:
+  title: Privacy Policy
+  updated: "Last updated: March 2026"
+  data_collection:
+    title: Data Collection
+    text: "Marky is a local-first Markdown editor. <strong>We do not collect, store, or transmit any personal data</strong> to external servers."
+  local_data:
+    title: Local Data
+    items:
+      - All documents you create, edit, or open with Marky remain on your device
+      - Your files are never uploaded to any server
+      - Auto-save and document history are stored locally only
+  no_telemetry:
+    title: No Telemetry
+    text: "We do not collect:"
+    items:
+      - Usage analytics
+      - Crash reports
+      - Device or browser information
+      - IP addresses
+  auto_updates:
+    title: Auto-Updates
+    text: "Marky uses GitHub Releases to check for available updates. When an update check occurs, your device makes an HTTPS request to GitHub's servers, which means <strong>your IP address is visible to GitHub</strong> during that request. No other data is sent. GitHub's own privacy policy applies to their handling of server logs."
+  third_party:
+    title: Third-Party Services
+    text: Other than the auto-update mechanism described above, Marky does not integrate with any third-party services that process user data.
+  open_source:
+    title: Open Source
+    text: "Marky is open-source software. You can review the source code at <a href=\"https://github.com/marky-editor/marky\">github.com/marky-editor/marky</a> to verify our privacy commitments."
+  changes:
+    title: Changes
+    text: "If we make any changes to this policy, they will be reflected in this document. Since the app runs entirely offline, we have no way to notify you of changes\u2014please check this policy periodically."
+  contact:
+    title: Contact
+    text: "For privacy concerns, please open an issue on the project's <a href=\"https://github.com/marky-editor/marky/issues\">GitHub repository</a>."
+
+languages:
+  en: English
+  es: Español
+  pt-br: Português (BR)

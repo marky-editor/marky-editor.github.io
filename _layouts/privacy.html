@@ -1,0 +1,76 @@
+{% assign t = site.data[page.lang] %}
+<!DOCTYPE html>
+<html lang="{{ t.html_lang }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ t.privacy.title }} — {{ t.title }}</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+            line-height: 1.6;
+            color: #1a1a1a;
+        }
+        h1 { margin-bottom: 0.25rem; }
+        h2 { margin-top: 2rem; }
+        ul { padding-left: 1.5rem; }
+        a { color: #0969da; }
+        .updated { color: #656d76; font-size: 0.9rem; }
+        .lang-switcher { margin-bottom: 1rem; font-size: 0.9rem; }
+        .lang-switcher a { margin-right: 0.75rem; }
+        .back-link { margin-top: 2rem; }
+    </style>
+</head>
+<body>
+    <div class="lang-switcher">
+        {% if page.lang == "en" %}<strong>{{ t.languages.en }}</strong>{% else %}<a href="{{ site.baseurl }}/privacy.html">{{ t.languages.en }}</a>{% endif %}
+        {% if page.lang == "es" %}<strong>{{ t.languages.es }}</strong>{% else %}<a href="{{ site.baseurl }}/es/privacy.html">{{ t.languages.es }}</a>{% endif %}
+        {% if page.lang == "pt-br" %}<strong>{{ t.languages["pt-br"] }}</strong>{% else %}<a href="{{ site.baseurl }}/pt-br/privacy.html">{{ t.languages["pt-br"] }}</a>{% endif %}
+    </div>
+
+    <h1>{{ t.privacy.title }}</h1>
+    <p class="updated">{{ t.privacy.updated }}</p>
+
+    <h2>{{ t.privacy.data_collection.title }}</h2>
+    <p>{{ t.privacy.data_collection.text }}</p>
+
+    <h2>{{ t.privacy.local_data.title }}</h2>
+    <ul>
+        {% for item in t.privacy.local_data.items %}
+        <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>{{ t.privacy.no_telemetry.title }}</h2>
+    <p>{{ t.privacy.no_telemetry.text }}</p>
+    <ul>
+        {% for item in t.privacy.no_telemetry.items %}
+        <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>{{ t.privacy.auto_updates.title }}</h2>
+    <p>{{ t.privacy.auto_updates.text }}</p>
+
+    <h2>{{ t.privacy.third_party.title }}</h2>
+    <p>{{ t.privacy.third_party.text }}</p>
+
+    <h2>{{ t.privacy.open_source.title }}</h2>
+    <p>{{ t.privacy.open_source.text }}</p>
+
+    <h2>{{ t.privacy.changes.title }}</h2>
+    <p>{{ t.privacy.changes.text }}</p>
+
+    <h2>{{ t.privacy.contact.title }}</h2>
+    <p>{{ t.privacy.contact.text }}</p>
+
+    <p class="back-link">
+        {% if page.lang == "en" %}<a href="{{ site.baseurl }}/">&larr; {{ t.title }}</a>
+        {% elsif page.lang == "es" %}<a href="{{ site.baseurl }}/es/">&larr; {{ t.title }}</a>
+        {% else %}<a href="{{ site.baseurl }}/pt-br/">&larr; {{ t.title }}</a>{% endif %}
+    </p>
+</body>
+</html>

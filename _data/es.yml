@@ -1,0 +1,92 @@
+lang: es
+html_lang: es
+title: Marky
+tagline: Un editor Markdown sin distracciones para tu escritorio
+
+nav:
+  privacy: Política de privacidad
+
+intro:
+  text: >
+    Marky es un editor de escritorio Markdown de código abierto para personas que quieren
+    un lugar tranquilo para escribir. Se inspira en Apostrophe de Linux, pero está construido
+    como una aplicación Electron multiplataforma con un renderizador React moderno, una vista
+    previa en vivo, una barra de herramientas de formato práctica, y exportaciones locales a
+    HTML y PDF. El objetivo no es convertir Markdown en una experiencia WYSIWYG pesada. El
+    objetivo es hacer que escribir en Markdown plano se sienta cómodo, confiable, y un poco
+    más cálido.
+
+features:
+  title: Qué hace
+  items:
+    - Edición Markdown en vivo con vista previa dividida
+    - Modos solo editor, solo vista previa, y vista dividida
+    - Una barra de herramientas de formato para acciones comunes de Markdown
+    - Renderizado de diagramas Mermaid en bloques de código
+    - Flujos locales de abrir, guardar, y guardar como
+    - Exportación a HTML y PDF independientes
+    - Seguimiento de cambios sin guardar
+    - Barra de título y controles de ventana multiplataforma personalizados
+
+goals:
+  title: Objetivos del proyecto
+  items:
+    - Mantener la experiencia de escritura enfocada, calmada, y humana
+    - Preservar Markdown como la fuente de verdad
+    - Hacer la vista previa y la exportación confiables, seguras sin conexión, y consistentes
+    - Mantener el código modular, tipado, y fácil de contribuir
+    - Construir algo que se sienta intencionalmente artesanal, no como una carcasa genérica de Electron
+
+downloads:
+  title: Descargas
+  latest: "Última versión: v0.1.0"
+  coming_soon: Próximamente
+  platforms:
+    linux: Linux
+    windows: Windows
+    macos: macOS
+
+source:
+  text: Marky es software de código abierto licenciado bajo AGPL-3.0.
+  link_text: Ver el código fuente en GitHub
+
+privacy:
+  title: Política de privacidad
+  updated: "Última actualización: marzo de 2026"
+  data_collection:
+    title: Recopilación de datos
+    text: "Marky es un editor Markdown local. <strong>No recopilamos, almacenamos ni transmitimos ningún dato personal</strong> a servidores externos."
+  local_data:
+    title: Datos locales
+    items:
+      - Todos los documentos que crees, edites o abras con Marky permanecen en tu dispositivo
+      - Tus archivos nunca se suben a ningún servidor
+      - El autoguardado y el historial de documentos se almacenan solo de forma local
+  no_telemetry:
+    title: Sin telemetría
+    text: "No recopilamos:"
+    items:
+      - Análisis de uso
+      - Informes de errores
+      - Información del dispositivo o navegador
+      - Direcciones IP
+  auto_updates:
+    title: Actualizaciones automáticas
+    text: "Marky usa GitHub Releases para verificar actualizaciones disponibles. Cuando se realiza una verificación de actualización, tu dispositivo hace una solicitud HTTPS a los servidores de GitHub, lo que significa que <strong>tu dirección IP es visible para GitHub</strong> durante esa solicitud. No se envían otros datos. La propia política de privacidad de GitHub se aplica a su manejo de los registros del servidor."
+  third_party:
+    title: Servicios de terceros
+    text: Aparte del mecanismo de actualización automática descrito anteriormente, Marky no se integra con ningún servicio de terceros que procese datos de usuario.
+  open_source:
+    title: Código abierto
+    text: "Marky es software de código abierto. Puedes revisar el código fuente en <a href=\"https://github.com/marky-editor/marky\">github.com/marky-editor/marky</a> para verificar nuestros compromisos de privacidad."
+  changes:
+    title: Cambios
+    text: "Si realizamos cambios en esta política, se reflejarán en este documento. Como la aplicación funciona completamente sin conexión, no tenemos forma de notificarte sobre cambios\u2014por favor revisa esta política periódicamente."
+  contact:
+    title: Contacto
+    text: "Para dudas sobre privacidad, por favor abre un issue en el <a href=\"https://github.com/marky-editor/marky/issues\">repositorio de GitHub</a> del proyecto."
+
+languages:
+  en: English
+  es: Español
+  pt-br: Português (BR)

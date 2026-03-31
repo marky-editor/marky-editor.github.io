@@ -1,0 +1,10 @@
+title: Marky
+url: https://marky-editor.github.io
+baseurl: ""
+
+markdown: kramdown
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - .tool-versions
